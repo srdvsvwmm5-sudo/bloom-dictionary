@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Bloom Dictionary · 꽃말 도감",
+  "short_name": "꽃말 도감",
+  "description": "한국어·영어·일본어 꽃 이름과 꽃말을 담은 파스텔 식물도감",
+  "lang": "ko-KR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f5ec",
+  "theme_color": "#e8efdf",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
