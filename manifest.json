@@ -1,0 +1,17 @@
+{
+  "name": "Bloom Dictionary · 꽃말 도감",
+  "short_name": "꽃말 도감",
+  "description": "한국어·영어·일본어 꽃 이름과 꽃말을 찾아보는 식물 도감",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f5ec",
+  "theme_color": "#e8efdf",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
